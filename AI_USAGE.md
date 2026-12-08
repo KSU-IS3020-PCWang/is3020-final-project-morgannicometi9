@@ -14,15 +14,7 @@ I asked Chat for suggestions on how to make my code better when I was struggling
 
 ## Changes Accepted
 
-Input validation: I accepted the addition of input validation to prevent users from entering empty fields or invalid bill amounts. To verify my understanding, I can enter incorrect information and observe how the program responds.
-
-CSV file storage: I accepted the CSV saving and loading functions so users would not lose their information. I can verify this by closing and reopening the program.
-
-Exception handling: I accepted try/except statements to prevent the program from crashing when certain errors occur. I can verify this by entering letters instead of numbers.
-
-Comments and docstrings: I accepted these changes because they make the code easier to read, understand, and explain.
-
-Menu organization: I accepted improvements to the menu because they make the application easier to navigate. I can verify this by selecting each menu option and reviewing its corresponding function.
+I accepted the addition of input validation to prevent users from entering empty fields or invalid bill amounts. To verify my understanding, I can enter incorrect information and observe how the program responds. I accepted the CSV saving and loading functions so users would not lose their information. I can verify this by closing and reopening the program. Also, I accepted try/except statements to prevent the program from crashing when certain errors occur. I can verify this by entering letters instead of numbers. I accepted these changes because they make the code easier to read, understand, and explain. Lastly, accepted improvements to the menu because they make the application easier to navigate. I can verify this by selecting each menu option and reviewing its corresponding function.
 
 ## Changes Rejected or Revised
 
